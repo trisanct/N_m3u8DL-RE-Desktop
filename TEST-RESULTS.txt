@@ -1,0 +1,32 @@
+test_default_mux (test_core.CoreTests.test_default_mux) ... ok
+test_headers_safe (test_core.CoreTests.test_headers_safe) ... ok
+test_invalid_parameters (test_core.CoreTests.test_invalid_parameters) ... ok
+test_real_three_tracks (test_core.CoreTests.test_real_three_tracks) ... ok
+test_runner (test_core.CoreTests.test_runner) ... ok
+test_separate_tracks (test_core.CoreTests.test_separate_tracks) ... ok
+test_stop (test_core.CoreTests.test_stop) ... ok
+test_windows_colon_in_mux (test_core.CoreTests.test_windows_colon_in_mux) ... ok
+test_concatenated_progress (test_regressions.RegressionTests.test_concatenated_progress) ... ok
+test_dll_code (test_regressions.RegressionTests.test_dll_code) ... ok
+test_ffmpeg_preflight_prevents_download (test_regressions.RegressionTests.test_ffmpeg_preflight_prevents_download) ... ok
+test_multibyte_split_and_cr (test_regressions.RegressionTests.test_multibyte_split_and_cr) ... ok
+test_mux_output_verified (test_regressions.RegressionTests.test_mux_output_verified) ... ok
+test_other_error_and_cancel (test_regressions.RegressionTests.test_other_error_and_cancel) ... ok
+test_reported_gbk_mojibake (test_regressions.RegressionTests.test_reported_gbk_mojibake) ... ok
+test_utf8_and_japanese_override (test_regressions.RegressionTests.test_utf8_and_japanese_override) ... ok
+test_zero_exit_error_child (test_regressions.RegressionTests.test_zero_exit_error_child) ... ok
+test_bad_metadata (test_tracks.TrackTests.test_bad_metadata) ... ok
+test_cleanup_on_failure (test_tracks.TrackTests.test_cleanup_on_failure) ... ok
+test_defaults_linked_group (test_tracks.TrackTests.test_defaults_linked_group) ... ok
+test_duplicate_url (test_tracks.TrackTests.test_duplicate_url) ... ok
+test_exact_url_rules (test_tracks.TrackTests.test_exact_url_rules) ... ok
+test_manual_args (test_tracks.TrackTests.test_manual_args) ... ok
+test_meta (test_tracks.TrackTests.test_meta) ... ok
+test_none_and_audio_only (test_tracks.TrackTests.test_none_and_audio_only) ... ok
+test_probe_fake_engine (test_tracks.TrackTests.test_probe_fake_engine) ... ok
+test_stale_and_output_changes (test_tracks.TrackTests.test_stale_and_output_changes) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 3.179s
+
+OK

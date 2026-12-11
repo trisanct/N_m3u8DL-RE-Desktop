@@ -1,0 +1,53 @@
+# Python / build output
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+.pytest_cache/
+.coverage
+
+# Local tools (download from official upstream)
+/bin/*
+!/bin/README.txt
+
+# Local settings, temporary data, credentials and logs
+.env
+.env.*
+*.log
+settings.json
+config.json
+meta.json
+raw.json
+cookies.txt
+cookies.json
+headers.txt
+headers.json
+*.key
+*.pem
+*.pfx
+*.m3u8
+*.mpd
+*.ism
+/tmp/
+/temp/
+/downloads/
+/output/
+*.ts
+*.m4s
+*.mp4
+*.mkv
+*.m4a
+*.aac
+*.mp3
+*.vtt
+*.srt
+*.webm
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
